@@ -74,13 +74,15 @@ section {
     top: 0;
     left: 0;
     width: 100%;
+    max-width: 100%;
+    overflow: visible;
     padding: 2rem 9%;
     background: var(--snd-bg-color);
     transition: background 0.3s ease;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    z-index: 100;
+    z-index: 1000;
 }
 
 .logo {
@@ -343,6 +345,10 @@ span {
 /* Portfolio Section */
 .portfolio {
     background: var(--snd-bg-color);
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
 }
 
 .portfolio h2 {
@@ -385,6 +391,7 @@ span {
     object-fit: contain;
     transition: .5s ease;
     display: block;
+    -webkit-user-drag: none;
 }
 
 .portfolio-box:hover img {
@@ -744,7 +751,6 @@ body::after {
 
 /* 📏 Enforce container size limits */
 section,
-.header,
 .footer,
 .about,
 .home {
