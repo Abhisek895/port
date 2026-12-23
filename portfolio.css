@@ -52,6 +52,9 @@ section {
 
 .home {
     min-height: 100vh;
+    min-height: 100dvh;
+    padding-top: 9rem;
+    padding-bottom: 3rem;
 }
 
 /* Explicit Alternating Background Colors */
@@ -174,16 +177,19 @@ span {
 }
 
 .btn {
-    display: inline-block;
-    padding: 1rem 2.8rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    padding: 1.1rem 2.8rem;
     background: var(--main-color);
     border-radius: 4rem;
     box-shadow: 0 0 1rem var(--main-color);
     font-size: 1.6rem;
     color: var(--bg-color);
-    letter-spacing: .1rem;
-    font-weight: 600;
-    transition: 0.6s ease;
+    letter-spacing: .08rem;
+    font-weight: 700;
+    transition: 0.35s ease;
     cursor: pointer;
     border: none;
     margin-top: 2rem;
@@ -191,6 +197,8 @@ span {
 
 .btn:hover {
     box-shadow: none;
+    background: var(--text-color);
+    color: var(--snd-bg-color);
 }
 
 .home-img {
@@ -817,14 +825,17 @@ section,
 
 /* 📄 CV Button */
 .Read-More-btn {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
     margin-top: 1.5rem;
-    padding: 1rem 2.8rem;
+    padding: 1.1rem 2.8rem;
     background: var(--main-color);
     color: var(--bg-color);
     border-radius: 4rem;
     font-size: 1.6rem;
-    font-weight: 600;
+    font-weight: 700;
     transition: all 0.4s ease;
     text-decoration: none;
     box-shadow: 0 0 10px var(--main-color);
@@ -926,15 +937,19 @@ section,
     .home {
         flex-direction: column-reverse;
         justify-content: center;
+        align-items: center;
         text-align: center;
-        min-height: auto;
-        padding-top: 11rem;
-        padding-bottom: 5rem;
-        gap: 3rem;
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding-top: 9.5rem;
+        padding-bottom: 3.5rem;
+        gap: 2.5rem;
     }
 
-    .home-content {
-        flex: 1 1 100%;
+    .home-content,
+    .home-img {
+        flex: 0 0 auto;
+        width: 100%;
     }
 
     .home-content h1 {
@@ -949,14 +964,10 @@ section,
         margin: 1rem 0.8rem;
     }
 
-    .home-img {
-        flex: 1 1 100%;
-    }
-
     .home-img img {
-        width: 65vw;
-        max-width: 28rem;
-        margin-top: 0;
+        width: 55vw;
+        max-width: 25rem;
+        margin: 0 auto;
     }
 
     .about {
